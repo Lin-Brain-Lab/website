@@ -14,7 +14,7 @@ title: Journal papers
 
 **2026**
 
-106\. "Closed-loop stimulation modulates attention shifting in childreny", Nebras M. Warsi, Simeon M. Wong, Karim Mithani, Sebastian C. Coleman, Olivia N. Arski, Hrishikesh Suresh, Jürgen Germann, Alexandre Boutet, Lauren Erdman, Flavia Venetucci Gouveia, Barbara Berger, Tamas Minarik, Fa-Hsuan Lin, Hsin-Ju Lee, Benjamin R. Morgan, Elizabeth Kerr, Mary Lou Smith, Ayako Ochi, Hiroshi Otsubo, Rohit Sharma, Carolina Gorodetsky, Puneet Jain, Shelly Weiss, Elizabeth J. Donner, Andres M. Lozano, O. Carter Snead, Sabine Kastner, Margot J. Taylor & George M. Ibrahim [_Nature Neuroscience_ (2026), May 13, doi: 10.1038/s41593-026-02294-0](https://www.nature.com/articles/s41593-026-02294-0/)
+106\. "Closed-loop stimulation modulates attention shifting in children", Nebras M. Warsi, Simeon M. Wong, Karim Mithani, Sebastian C. Coleman, Olivia N. Arski, Hrishikesh Suresh, Jürgen Germann, Alexandre Boutet, Lauren Erdman, Flavia Venetucci Gouveia, Barbara Berger, Tamas Minarik, Fa-Hsuan Lin, Hsin-Ju Lee, Benjamin R. Morgan, Elizabeth Kerr, Mary Lou Smith, Ayako Ochi, Hiroshi Otsubo, Rohit Sharma, Carolina Gorodetsky, Puneet Jain, Shelly Weiss, Elizabeth J. Donner, Andres M. Lozano, O. Carter Snead, Sabine Kastner, Margot J. Taylor & George M. Ibrahim [_Nature Neuroscience_ (2026), May 13, doi: 10.1038/s41593-026-02294-0](https://www.nature.com/articles/s41593-026-02294-0/)
 
 **2025**
 
@@ -30,7 +30,7 @@ title: Journal papers
 
 100\. "Identification of cortical targets for modulating function supported by the human hippocampal network", Hsin-Ju Lee, Fa-Hsuan Lin, [_Human Brain Mapping_ (2025), Vol. 46 (5), e70167, doi: 10.1002/hbm.70167](https://pmc.ncbi.nlm.nih.gov/articles/PMC11979967/)
 
-99\. "Detection of epileptogenic zones in people with epilepsy using optimized EEG-fMRI", Po-Tso Lin, Jia-Hong Sie, Hsin-Ju Lee, Chien-Chen Chou, Yen-Cheng Shih, Chien Chen, Fa-Hsuan Lin, Wen-Jui Kuo, Hui Ming Khoo, Hsiang-Yu Yu, [_Epilepsy & Behavior_ (2025), Vol. 164, 11057, doi: 10.1016/j.yebeh.2024.110257](https://www.sciencedirect.com/science/article/pii/S1525505024006395)
+99\. "Detection of epileptogenic zones in people with epilepsy using optimized EEG-fMRI", Po-Tso Lin, Jia-Hong Sie, Hsin-Ju Lee, Chien-Chen Chou, Yen-Cheng Shih, Chien Chen, Fa-Hsuan Lin, Wen-Jui Kuo, Hui Ming Khoo, Hsiang-Yu Yu, [_Epilepsy & Behavior_ (2025), Vol. 164, 11057, doi: 10.1016/j.yebeh.2024.11057](https://www.sciencedirect.com/science/article/pii/S1525505024006395)
 
 98\. "Supportive but biased: perceptual neural intergroup bias is sensitive to minor reservations about supporting outgroup immigration", Annika Kluge, Niloufar Zebarjadi, Matilde Tassinari, Fa-Hsuan Lin, Iiro P. Jääskeläinen, Inga Jasinskaja-Lahti, Jonathan Levy, [_Neuropsychologia_ (2025), Vol. 28, 109068, doi: 10.1016/j.neuropsychologia.2025.109068](https://www.sciencedirect.com/science/article/pii/S002839322500003X?via%3Dihub) 
 
@@ -137,7 +137,7 @@ Clinical Neurophysiology", Hsin-Ju Lee, Lin-Yao Chien, Hsiang-Yu Yu, Cheng-Chia 
 
 **2014**
 
-57\. “[Improving the spatial resolution of magnetic resonance inverse imaging via the blipped-CAIPI acquisition scheme](https://drive.google.com/file/d/1MkBx90tzcQPWaxj76oa937YEVPtfKIMA/view?usp=share_link)“, Wei-Tang Chang, Kawin Setsompop, Jyrki Ahveninen, John W. Belliveau, Fa-Hsuan Lin, [_NeuroImage_ (2014), Vol. 91, pp. 401-11]()
+57\. “[Improving the spatial resolution of magnetic resonance inverse imaging via the blipped-CAIPI acquisition scheme](https://drive.google.com/file/d/1MkBx90tzcQPWaxj76oa937YEVPtfKIMA/view?usp=share_link)“, Wei-Tang Chang, Kawin Setsompop, Jyrki Ahveninen, John W. Belliveau, Thomas Witzel, Fa-Hsuan Lin, [_NeuroImage_ (2014), Vol. 91, pp. 401-11]()
 
 56\. “[Increasing fMRI sampling rate improves Granger causality estimates](https://drive.google.com/file/d/1eyA5ASo5CGx2IB3ZDqknB1GEozbrH4XV/view?usp=share_link)“,Fa-Hsuan Lin, Jyrki Ahveninen, Tommi Raij, Thomas Witzel, Ying-Hua Chu, Iiro P. Jääskeläinen, Kevin Wen-Kai Tsai, Wen-Jui Kuo, John W. Belliveau, [_PLoS ONE_(2014), 9(6): e100319. doi:10.1371/journal.pone.0100319](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100319)
 
@@ -205,7 +205,7 @@ Clinical Neurophysiology", Hsin-Ju Lee, Lin-Yao Chien, Hsiang-Yu Yu, Cheng-Chia 
 
 30\. “[Functional and effective connectivity of visuomotor control systems demonstrated using generalized partial least squares and structural equation modeling](https://drive.google.com/file/d/1VVWuak3gw-qKvoxUNXxdtxoVKD76VIzX/view?usp=share_link)“, Fa-Hsuan Lin, John A. Agnew, John W. Belliveau, Thomas A. Zeffiro, [_Human Brain Mapping_ (2009), Vol. 30, pp. 2232-2251]()
 
-29\. “[Dynamic Granger causality modeling with application to interictal spike propagation](https://drive.google.com/file/d/191guXmj_ggqG5B6sPZKKT8a3G2k8T7_H/view?usp=share_link)“, Fa-Hsuan Lin, Keiko Hara, Vic Solo, Mark Vangel, John Belliveau, Steven Stufflebeam, Matti Hämäläinen, [_Human Brain Mapping_ (2009), Vol. 30, pp. 1877-1896]()
+29\. “[Dynamic Granger causality modeling with application to interictal spike propagation](https://drive.google.com/file/d/191guXmj_ggqG5B6sPZKKT8a3G2k8T7_H/view?usp=share_link)“, Fa-Hsuan Lin, Keiko Hara, Vic Solo, Mark Vangel, John Belliveau, Steven Stufflebeam, Matti Hämäläinen, [_Human Brain Mapping_ (2009), Vol. 30, pp. 1877-1886]()
 
 28\. “[Superresolution parallel magnetic resonance imaging: application to functional and spectroscopic imaging](https://drive.google.com/file/d/1KrIwkGB0c5x8WXUNOHqBOuWql1T7AJbh/view?usp=share_link)“, Ricardo Otazo, Fa-Hsuan Lin, Graham Wiggins, Ramiro Jordan, Daniel Sodickson, Stefan Posse, [_NeuroImage_ (2009), Vol 47, pp. 220-230]()
 
