@@ -14,6 +14,8 @@ title: Journal papers
 
 **2026**
 
+107\. "Relating layer fMRI signals to acoustics and intracranial neuronal activity in the human auditory cortex in a naturalistic design", Hsin-Ju Lee, Jyrki Ahveninen, Hsiang-Yu Yu, Chien-Chen Chou, Cheng-Chia Lee, Wen-Jui Kuo, Hankyeol Lee, Kamil Uludag, Fa-Hsuan Lin, [_Elife_ (2026), accepted pre-print; doi: 10.7554/eLife.111453.1](https://elifesciences.org/reviewed-preprints/111453/reviews#peer-review-0)
+
 106\. "Closed-loop stimulation modulates attention shifting in children", Nebras M. Warsi, Simeon M. Wong, Karim Mithani, Sebastian C. Coleman, Olivia N. Arski, Hrishikesh Suresh, Jürgen Germann, Alexandre Boutet, Lauren Erdman, Flavia Venetucci Gouveia, Barbara Berger, Tamas Minarik, Fa-Hsuan Lin, Hsin-Ju Lee, Benjamin R. Morgan, Elizabeth Kerr, Mary Lou Smith, Ayako Ochi, Hiroshi Otsubo, Rohit Sharma, Carolina Gorodetsky, Puneet Jain, Shelly Weiss, Elizabeth J. Donner, Andres M. Lozano, O. Carter Snead, Sabine Kastner, Margot J. Taylor & George M. Ibrahim [_Nature Neuroscience_ (2026), May 13, doi: 10.1038/s41593-026-02294-0](https://www.nature.com/articles/s41593-026-02294-0/)
 
 **2025**
