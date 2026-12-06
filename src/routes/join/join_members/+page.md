@@ -31,9 +31,13 @@ KJ Woudsma (Department of Medical Biophysics, University of Toronto; 2023-)
 
 Moh Israq (Department of Medical Biophysics, University of Toronto; 2023-)
 
-Mikko Nyrhinen (Aalto University; supervised by Prof. Risto Ilmoniemi; 2018-)
+Yifei Ren (Department of Medical Biophysics, University of Toronto; 2026-)
 
 ## Alumni
+Julia Cosma (University of Toronto and Sunnybrook Research Institute; 2026)
+
+Mikko Nyrhinen, Ph.D. (Aalto University; supervised by Prof. Risto Ilmoniemi; 2018-2026)
+
 Aidin Arbabi, Ph.D. (University of Toronto and Sunnybrook Research Institute; 2023-2024)
 
 Yanitza Trosel, Ph.D. (University of Toronto and Sunnybrook Research Institute; 2023-2024)
