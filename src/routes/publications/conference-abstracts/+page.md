@@ -31,6 +31,8 @@ title: Conference Abstracts
 
 **2023**
 
+“Accuracy of EEG-phase estimation for closed-loop brain stimulation inside the MRI device”, Joonas Laurinoja, Umair Hassan, Mikko Nyrhinen, Matilda Makkonen, Pantelis Lioumis, Fa-Hsuan Lin, Christoph Zrenner, Risto Ilmoniemi, Dogu Baran Aydogan, 5th International Brain Stimulation Conference (2023); [_Brain Stimulation_ 16(1), 302-303. doi: 10.1016/j.brs.2023.01.546](https://doi.org/10.1016/j.brs.2023.01.546)
+
 “Entrainment Between Musical Stimuli And Cortical Depth-Dependent FMRI Signals”, Hsin-Ju Lee, Hankyeol Lee, Kamil Uludag, and Fa-Hsuan Lin, Intl. Soc. Mag. Reson. Med. (2023); 3671
 
 “A High Impedance Radio-Frequency System Improves The Decoupling Between Receiving Coils In MRI”, Yu-Lung Tang, Hsin-Ju Lee, and Fa-Hsuan Lin, Intl. Soc. Mag. Reson. Med. (2023); 2197
